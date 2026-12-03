@@ -477,6 +477,7 @@ My solutions to LeetCode problems while practicing Data Structures and Algorithm
 | [0094-binary-tree-inorder-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0110-balanced-binary-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0145-binary-tree-postorder-traversal) |
 ## Algorithm X
@@ -538,6 +539,7 @@ My solutions to LeetCode problems while practicing Data Structures and Algorithm
 | [0100-same-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0110-balanced-binary-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0145-binary-tree-postorder-traversal) |
 ## Binary Tree
@@ -547,6 +549,7 @@ My solutions to LeetCode problems while practicing Data Structures and Algorithm
 | [0100-same-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0110-balanced-binary-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0145-binary-tree-postorder-traversal) |
 ## Breadth-First Search
