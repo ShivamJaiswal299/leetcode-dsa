@@ -84,6 +84,7 @@ My solutions to LeetCode problems while practicing Data Structures and Algorithm
 | [0055-jump-game](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0410-split-array-largest-sum) |
@@ -478,6 +479,7 @@ My solutions to LeetCode problems while practicing Data Structures and Algorithm
 | [0100-same-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0543-diameter-of-binary-tree) |
@@ -541,6 +543,7 @@ My solutions to LeetCode problems while practicing Data Structures and Algorithm
 | [0102-binary-tree-level-order-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0543-diameter-of-binary-tree) |
@@ -552,6 +555,7 @@ My solutions to LeetCode problems while practicing Data Structures and Algorithm
 | [0102-binary-tree-level-order-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0543-diameter-of-binary-tree) |
@@ -564,5 +568,6 @@ My solutions to LeetCode problems while practicing Data Structures and Algorithm
 ## DP on Trees
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/ShivamJaiswal299/leetcode-dsa/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
