@@ -11,11 +11,12 @@
  */
 class Solution {
 public:
+//normal bfs traversal just with a reverse operation.
     vector<vector<int>> zigzagLevelOrder(TreeNode* root) {
         if(root==NULL) return {};
         queue <TreeNode*> q;
         vector<vector<int>> ans;
-        bool revflag=true;
+        bool revflag=true;//alternatively reverse the each level.
         q.push(root);
         while(!q.empty()){
             int levelsize = q.size();
