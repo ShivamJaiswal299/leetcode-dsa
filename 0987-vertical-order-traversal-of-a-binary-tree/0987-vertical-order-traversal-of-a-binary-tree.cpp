@@ -17,7 +17,7 @@ public:
 
         queue <pair<TreeNode*,pair<int,int>>> q;//to help BFS traversal.
         q.push({root,{0,0}});
-        map<int,map<int,multiset<int>>> mp; //this will actually store the nodes with the coordinates (as queue store nothing after traversal).  {vert,{col,MULTISET}}
+        map<int,map<int,multiset<int>>> mp; //this will actually store the nodes with the coordinates (as queue store nothing after traversal).  {vert,{row,MULTISET}}
         while(!q.empty()){
             auto temp = q.front();
             TreeNode* curr = temp.first;
@@ -33,7 +33,7 @@ public:
         for(auto i:mp){ //{_,{_,_}}  -> this is the type
             vector<int> temp;
             for(auto j:i.second){//{_,_}  -> this is the type.
-                temp.insert(temp.end(),j.second.begin(),j.second.end());//j.second stores the node value.
+                temp.insert(temp.end(),j.second.begin(),j.second.end());//j.second stores the node values.
             }
             ans.push_back(temp);
         }
