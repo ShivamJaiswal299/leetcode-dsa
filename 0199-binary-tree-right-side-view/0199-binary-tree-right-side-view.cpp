@@ -12,22 +12,19 @@
 class Solution {
 public:
     vector<int> rightSideView(TreeNode* root) {
-        if(root==NULL) return {};
-        queue<pair<int,TreeNode*>> q;
-        q.push({0,root});
-        map<int,int> mp;
-        while(!q.empty()){
-            auto curr = q.front();
-            q.pop();
-            int level = curr.first;
-            TreeNode* node = curr.second;
-            if(node->left!=NULL) q.push({level+1,node->left});
-            if(node->right!=NULL) q.push({level+1,node->right});
-            mp[level]=node->val;
-        }
         vector<int> ans;
-        for(auto it: mp){
-            ans.push_back(it.second);
+        if(root==NULL) return ans;
+        queue<TreeNode*> q;
+        q.push(root);
+        while(!q.empty()){
+            int n = q.size();
+            for(int i=0; i<n; i++){
+                TreeNode* node = q.front();
+                q.pop();
+                if(node->left) q.push(node->left);
+                if(node->right) q.push(node->right);
+                if(i==n-1) ans.push_back(node->val);
+            }
         }
         return ans;
     }
