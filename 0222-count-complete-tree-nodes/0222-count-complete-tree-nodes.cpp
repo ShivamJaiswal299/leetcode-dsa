@@ -27,7 +27,7 @@ public:
     int countNodes(TreeNode* root) {
 //idea is that - at each node, at least one child's subtree is perfect and returns immediately, so only one path of recursion goes deeper.
         if(root==NULL) return 0;
-        int hl = 0 , hr = 0;
+        int hl = 0 , hr = 0;//count levels
         TreeNode* curr = root;
         while(curr){
             hl++;
@@ -38,7 +38,7 @@ public:
             hr++;
             curr=curr->right;
         }
-        if(hr==hl) return (1<<hl)-1; // perfect binary tree.
+        if(hr==hl) return (1<<hl)-1; // perfect binary tree , nodes =(2^L-1).here we use bitshifting as ^ means xor in cpp.
         return 1+countNodes(root->left)+countNodes(root->right);
 
     }
